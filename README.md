@@ -1,3 +1,6 @@
+# Autor
+Gabriela Valentina Cañaviri Villanueva GH1037779
+
 # Berlin S-bahn manager
 Sistem to manage the S-Bahn trains
 
